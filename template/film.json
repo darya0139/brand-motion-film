@@ -1,0 +1,117 @@
+{
+  "dir": "ltr",
+  "format": "wide",
+  "accent": "#e9a23b",
+  "background": "#0a0a0c",
+  "brand": {
+    "name": "NORTH CAFE",
+    "tagline": "Coffee, done right",
+    "website": "example.com"
+  },
+  "title": {
+    "first": "The best",
+    "from": "coffee",
+    "to": "mornings"
+  },
+  "lines": [
+    "Everything for a good start:",
+    "fresh coffee, warm bread,",
+    "and a quiet place to sit."
+  ],
+  "button": "See the menu",
+  "products": [
+    {
+      "name": "Espresso",
+      "kind": "Coffee",
+      "color": "#8a4b22",
+      "icon": "☕"
+    },
+    {
+      "name": "Croissant",
+      "kind": "Bakery",
+      "color": "#d9962f",
+      "icon": "🥐"
+    },
+    {
+      "name": "Iced Latte",
+      "kind": "Cold",
+      "color": "#3f8fb0",
+      "icon": "🧊"
+    },
+    {
+      "name": "Matcha",
+      "kind": "Tea",
+      "color": "#5f9a3c",
+      "icon": "🍵"
+    },
+    {
+      "name": "Cheesecake",
+      "kind": "Dessert",
+      "color": "#c77f9a",
+      "icon": "🍰"
+    },
+    {
+      "name": "Fresh Juice",
+      "kind": "Cold",
+      "color": "#e07b22",
+      "icon": "🍊"
+    },
+    {
+      "name": "Sandwich",
+      "kind": "Food",
+      "color": "#7a9a3a",
+      "icon": "🥪"
+    },
+    {
+      "name": "Beans 250 g",
+      "kind": "To go",
+      "color": "#5a3a26",
+      "icon": "🫘"
+    }
+  ],
+  "stops": [
+    {
+      "product": "Espresso",
+      "line": "Two shots, ready in a minute",
+      "demo": {
+        "type": "number",
+        "value": 4.9,
+        "after": " / 5",
+        "label": "Average rating from our guests"
+      }
+    },
+    {
+      "product": "Croissant",
+      "line": "Baked every morning at six",
+      "demo": {
+        "type": "list",
+        "points": [
+          "Real butter",
+          "No frozen dough",
+          "Warm until ten"
+        ]
+      }
+    },
+    {
+      "product": "Matcha",
+      "line": "Not sure what to order?",
+      "demo": {
+        "type": "chat",
+        "ask": "Something light, no coffee?",
+        "answer": [
+          "Try the matcha latte:",
+          "soft, green and not too sweet."
+        ]
+      }
+    }
+  ],
+  "chips": [
+    "All",
+    "Bakery",
+    "Fresh coffee"
+  ],
+  "claims": [
+    "More than a cafe",
+    "A good place to start."
+  ]
+}
